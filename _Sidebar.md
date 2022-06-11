@@ -1,4 +1,4 @@
-# HMI
+# [HMI](https://jgsun.github.io/)
 # system
 # Memory
 # Processing
