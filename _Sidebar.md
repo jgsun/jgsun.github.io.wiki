@@ -1,6 +1,6 @@
-HMI
-system
-Memory
-Processing
-Storage
-Network
+# HMI
+# system
+# Memory
+# Processing
+# Storage
+# Network
